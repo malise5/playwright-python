@@ -1,0 +1,6 @@
+USERNAME = "Admin"
+PASSWORD = "admin123"
+
+DEFAULT_TIMEOUT = 10000
+
+HEADLESS = False
